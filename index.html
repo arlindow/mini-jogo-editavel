@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Plataforma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Mini Plataforma</h1>
+    <div class="configuracao">
+        <input id="nome" placeholder="Nome do personagem">
+        <label for="personagem">Escolha seu personagem</label>
+        <input type="file" id="personagem" accept="image/*">
+        <label for="cenario">Escolha o cenário</label>
+        <input type="file" id="cenario" accept="image/*">
+        <button onclick="iniciar()">Iniciar jogo</button>
+    </div>
+    <div id="painel">
+        <span>Vidas: <span id="vidas">3</span></span>
+        <span>Moedas: <span id="moedas">0</span></span>
+    </div>
+    <div id="jogo">
+        <img id="heroi" src="" alt="Personagem">
+        <span id="moeda">🪙</span>
+        <span id="chegada">🏁</span>
+        <span id="obstaculo">🔥</span>
+    </div>
+    <div id="gameOver" style="display: none;">
+        <h1>GAME OVER!</h1>
+        <p>Você perdeu todas as vidas!</p>
+        <button onclick="reiniciar()">Jogar novamente</button>
+    </div>
+    <p>
+        Use as setas: esquerda e direita para andar e ESPAÇO para pular.
+    </p>
+    <script src="script.js"></script>
+</body>
+</html>
